@@ -1,4 +1,4 @@
-**WARNING**:** This wiki is currently under construction and may contain inaccuracies.**
+**WARNING: This wiki is currently under construction and may contain inaccuracies.**
 
 
 Syndicate Rule Engine is a solution that allows checking and assessing virtual infrastructures in AWS, Azure, GCP infrastructures against different types of standards, requirements, and rulesets.
