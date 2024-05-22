@@ -1,4 +1,6 @@
-**WARNING**: This wiki is currently under constructions and main contain inaccuracies.
+**WARNING**:** This wiki is currently under construction and may contain inaccuracies.**
+
+
 Syndicate Rule Engine is a solution that allows checking and assessing virtual infrastructures in AWS, Azure, GCP infrastructures against different types of standards, requirements, and rulesets.
 
 By default, the solution covers hundreds of security, compliance, utilization, and cost-effectiveness rules, which cover world-known standards like GDPR, PCI DSS, CIS Benchmark, and a bunch of others.
